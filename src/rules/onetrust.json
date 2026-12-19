@@ -1,0 +1,10 @@
+{
+  "id": "onetrust",
+  "api": "onetrust",
+  "banner": "#onetrust-consent-banner, #onetrust-banner-sdk, .onetrust-pc-dark-filter",
+  "rejectButton": "#onetrust-reject-all-handler",
+  "acceptAllButton": "#onetrust-accept-btn-handler",
+  "prefsButton": "#onetrust-pc-btn-handler",
+  "saveButton": ".ot-pc-save-handler, .save-pc-btn-handler",
+  "categoryCheckbox": ".ot-checkbox-item input, input.ot-checkbox-input"
+}

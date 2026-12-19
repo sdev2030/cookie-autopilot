@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Cookie Autopilot",
+  "version": "0.1.0",
+  "description": "Automatically handles cookie consent banners using minimal-consent choices. Deterministic rules only: no network calls, no LLMs, no tracking. All settings stay local.",
+  "permissions": ["storage"],
+  "optional_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Cookie Autopilot"
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/main.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

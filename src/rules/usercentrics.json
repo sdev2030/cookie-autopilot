@@ -1,0 +1,6 @@
+{
+  "id": "usercentrics",
+  "banner": "#usercentrics-cmp, #usercentrics-root",
+  "rejectButton": "[data-testid='***']",
+  "acceptAllButton": "[data-testid='***']"
+}

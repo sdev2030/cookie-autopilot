@@ -1,0 +1,6 @@
+{
+  "id": "complianz",
+  "banner": ".cmplz-cookiebanner, #cmplz-cookiebanner-container",
+  "prefsButton": ".cmplz-manage-consent",
+  "saveButton": ".cmplz-save-consent"
+}

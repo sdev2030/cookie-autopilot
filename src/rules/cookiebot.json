@@ -1,0 +1,9 @@
+{
+  "id": "cookiebot",
+  "api": "cookiebot",
+  "banner": "#CybotCookiebotDialog",
+  "rejectButton": ".CybotCookiebotDialogBodyButtonDecline",
+  "acceptAllButton": ".CybotCookiebotDialogBodyButtonAccept",
+  "prefsButton": ".CybotCookiebotDialogBodyLevelButtonSettings",
+  "saveButton": ".CybotCookiebotDialogBodyButtonAccept"
+}

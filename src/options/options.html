@@ -1,0 +1,77 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Cookie Autopilot — Options</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        margin: 2rem;
+        max-width: 40rem;
+      }
+      label {
+        display: block;
+        margin: 0.75rem 0;
+      }
+      textarea {
+        width: 100%;
+        min-height: 4rem;
+      }
+      section {
+        margin-bottom: 1.5rem;
+      }
+      button {
+        margin: 0.25rem 0.25rem 0.25rem 0;
+      }
+      .note {
+        color: #555;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Cookie Autopilot</h1>
+    <section>
+      <h2>General</h2>
+      <label><input type="checkbox" id="enabled" /> Enabled</label>
+      <label
+        >Default action
+        <select id="defaultAction">
+          <option value="reject">Reject non-essential (recommended)</option>
+          <option value="accept-necessary">Accept only necessary</option>
+          <option value="accept-all">Accept all</option>
+          <option value="none">Do nothing (report only)</option>
+        </select>
+      </label>
+      <label
+        >Scope
+        <select id="scope">
+          <option value="all">All sites</option>
+          <option value="allowlist">Only allowlisted sites</option>
+          <option value="denylist">All sites except denylist</option>
+        </select>
+      </label>
+      <label>Allowlist (one domain per line)<textarea id="allowlist"></textarea></label>
+      <label>Denylist (one domain per line)<textarea id="denylist"></textarea></label>
+    </section>
+    <section>
+      <h2>Data</h2>
+      <p class="note">
+        All settings and the activity log live in your browser (chrome.storage.local). Nothing is
+        sent anywhere.
+      </p>
+      <button id="export">Export settings + log (JSON)</button>
+      <button id="import">Import settings (JSON)</button>
+      <input type="file" id="import-file" accept="application/json" hidden />
+      <button id="clear-log">Clear activity log</button>
+    </section>
+    <section>
+      <h2>Privacy</h2>
+      <p class="note">
+        Cookie Autopilot is code-only: deterministic selectors and phrase rules. No LLMs, no network
+        requests, no telemetry. It never reads page content beyond detecting consent banners.
+      </p>
+    </section>
+    <script src="options.js"></script>
+  </body>
+</html>

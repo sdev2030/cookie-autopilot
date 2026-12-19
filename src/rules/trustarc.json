@@ -1,0 +1,5 @@
+{
+  "id": "trustarc",
+  "banner": "#truste-consent-track, .truste-inner, #trustarc-consent",
+  "rejectButton": "#trusteButtonGroupDeny, .btn-decline"
+}

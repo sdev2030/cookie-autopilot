@@ -1,0 +1,8 @@
+{
+  "id": "cookieyes",
+  "banner": ".cky-consent-container",
+  "rejectButton": ".cky-btn-reject, .cky-reject-btn",
+  "acceptAllButton": ".cky-btn-accept",
+  "prefsButton": ".cky-btn-customize",
+  "saveButton": ".cky-config-btns-save, .cky-btn-consent"
+}

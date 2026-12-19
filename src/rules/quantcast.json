@@ -1,0 +1,5 @@
+{
+  "id": "quantcast",
+  "banner": "#qc-cmp2-ui, .qc-cmp2-container",
+  "rejectButton": "button[class*='reject']"
+}
